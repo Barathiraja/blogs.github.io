@@ -1,2 +1,2 @@
-# Barathi.github.io
+# Repo for the engineering brainstorm blogs
 Blogging stuff
